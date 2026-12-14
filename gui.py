@@ -5,10 +5,10 @@ from game_management import game_management
 from movement_validation import MovementValidation
 from alpha_beta_ai import AlphaBetaAI
 # SETTINGS
-SIZE = 70
-MAX_SIZE = 80
+SIZE = 100
+MAX_SIZE = 100
 MIN_SIZE = 36
-RESERVED_HEIGHT = 430
+RESERVED_HEIGHT = 310
 ROWS = 8
 COLS = 8
 AI_COLOR = "beige"
